@@ -46,13 +46,37 @@ code/
 │   ├── langgraph_state.py        # checkpoint + interrupt
 │   ├── multi_agent_supervisor.py
 │   └── isolation.py              # 上下文/权限/存储三层隔离
-└── M09/                     # 评测 / 可观测 / 安全 / 成本
-    ├── eval_harness.py           # 三层指标 + 评测集
-    ├── llm_judge.py
-    ├── tracing.py                # trace / span / 成本归因
-    ├── injection_defense.py      # 直接 + 间接注入
-    ├── sandbox.py
-    └── budget_guard.py           # 预算护栏 + 模型路由
+├── M09/                     # 评测 / 可观测 / 安全 / 成本
+│   ├── eval_harness.py           # 三层指标 + 评测集
+│   ├── llm_judge.py
+│   ├── tracing.py                # trace / span / 成本归因
+│   ├── injection_defense.py      # 直接 + 间接注入
+│   ├── sandbox.py
+│   └── budget_guard.py           # 预算护栏 + 模型路由
+└── tracks/                  # 纵轴：四条主线的可运行实现 ★
+    ├── T1_memory/                # 分层记忆：写入 / 召回 / 治理 / 评测
+    │   ├── layers.py
+    │   ├── write_policy.py
+    │   ├── recall_policy.py
+    │   └── memory_eval.py        # 消融实验
+    ├── T2_runtime/               # 自己的 mini runtime
+    │   ├── state_machine.py
+    │   ├── event_log.py          # 事件溯源 + replay
+    │   ├── policy_pipeline.py    # 校验/权限/审批/沙箱/裁剪/审计
+    │   ├── context_scheduler.py
+    │   ├── budget_guard.py
+    │   └── mini_runtime.py       # 集大成
+    ├── T3_eval/                  # 评测体系
+    │   ├── dataset.py            # 20 条评测集
+    │   ├── graders.py            # 代码评分器 + LLM-judge
+    │   ├── metrics.py            # 三层指标
+    │   ├── error_analysis.py     # 轨迹归类找失败簇
+    │   └── regression_gate.py
+    └── T4_observability/         # 可观测
+        ├── tracing.py            # event / span / trace
+        ├── cost_attribution.py
+        ├── failure_taxonomy.py
+        └── alert.py
 ```
 
 ## 每个实验的写法约定
@@ -84,12 +108,19 @@ export ANTHROPIC_API_KEY=...
 
 ## 完成打卡
 
+**横轴（模块）**
 - [ ] M01 · 五种 workflow 模式各跑通一个
 - [ ] M02 · 手写 ReAct + 死循环防护（**最高优先级**）
 - [ ] M03 · 真实 MCP Server 能被 client 连上
 - [ ] M04 · 压缩器自测"关键约束不丢"
 - [ ] M05 · 记忆写入/召回策略可演示
 - [ ] M06 · 混合检索 + Rerank 跑通
-- [ ] M07 · 自己的 mini harness（事件溯源 + 回放）
+- [ ] M07 · 三大 Harness 六子系统对照
 - [ ] M08 · LangGraph 断点恢复
 - [ ] M09 · 评测集 + trace + 注入防御 + 预算护栏
+
+**纵轴（主线）★ 更重要**
+- [ ] T1 · 分层记忆可运行 + **一次记忆消融实验**
+- [ ] T2 · **自己的 mini runtime**（事件日志 + 回放 + 预算 + 策略管道 + compaction）
+- [ ] T3 · 20 条评测集 + 两种评分器 + **一次完整错误分析报告**
+- [ ] T4 · tracing 三层 + 成本归因 + **用 trace 定位一个真实 bug**
