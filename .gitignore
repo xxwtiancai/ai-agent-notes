@@ -1,3 +1,7 @@
+# macOS 资源分叉（外置盘常见）
+._*
+.DS_Store
+
 # 环境
 .venv/
 venv/
