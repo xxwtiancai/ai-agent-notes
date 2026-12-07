@@ -1,0 +1,28 @@
+# 环境
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.local
+
+# 密钥（绝不入库）
+*_key
+*.pem
+secrets.json
+
+# 工具产物
+.DS_Store
+.idea/
+.vscode/
+node_modules/
+.pytest_cache/
+.ruff_cache/
+coverage/
+
+# 生成物
+*.pdf
+site/
+dist/
+build/
+*.egg-info/
