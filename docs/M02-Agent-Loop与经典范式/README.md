@@ -49,16 +49,16 @@ Plan（定大方向和步骤拆解）
 
 ## 子卡片清单
 
-- [ ] `01-最小Agent-Loop-不依赖框架手写.md` ★★★
-- [ ] `02-ReAct-原理实现与失败分析.md` ★★★
-- [ ] `03-Plan-and-Execute与Replan.md` ★
-- [ ] `04-Reflection与Reflexion-语言化自我强化.md` ★
-- [ ] `05-混合范式-何时plan何时react.md` ★
-- [ ] `06-死循环检测与三层防护.md` ★★★
-- [ ] `07-预算与终止条件设计.md` ◆
-- [ ] `08-结构化输出与状态机约束.md` ◆
-- [ ] `09-Loop的流式化与中断恢复.md` ◆
-- [ ] `10-读ReAct论文-数据与失败案例.md` ○
+- [x] `01-最小Agent-Loop-不依赖框架手写.md` ★★★
+- [x] `02-ReAct-原理实现与失败分析.md` ★★★
+- [x] `03-Plan-and-Execute与Replan.md` ★
+- [x] `04-Reflection与Reflexion-语言化自我强化.md` ★
+- [x] `05-混合范式-何时plan何时react.md` ★
+- [x] `06-死循环检测与三层防护.md` ★★★
+- [x] `07-预算与终止条件设计.md` ◆
+- [x] `08-结构化输出与状态机约束.md` ◆
+- [x] `09-Loop的流式化与中断恢复.md` ◆
+- [x] `10-读ReAct论文-数据与失败案例.md` ○
 
 ## 必答问题
 
