@@ -24,7 +24,8 @@
 
 ## 本子域专属的坑
 
-> 继承分支 [../AGENTS.md](../AGENTS.md) 的禁止事项；这里只记本子域独有的坑。
+> 约束见 [AGENTS.md](AGENTS.md)（本子域独有）与 [../AGENTS.md](../AGENTS.md)（分支级）。
+> 这里只记写作过程中发现的、AGENTS.md 里还没写的坑。
 
 - （待补）
 
