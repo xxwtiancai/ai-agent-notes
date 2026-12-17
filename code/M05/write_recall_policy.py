@@ -46,10 +46,13 @@ def _score(mem, query, today=date(2026, 12, 18)) -> float:
     return sim * decay * boost
 
 
-def recall(query, threshold=0.12, top_k=2):
+def recall(query, threshold=0.12, top_k=2, topic=None):
+    """topic 是「主题标签过滤」—— 防止不同话题的记忆互相串味（见卡片 04）"""
     cand = [(_score(m, query), m) for m in MEMORY]
-    cand = [c for c in cand if c[0] >= threshold]   # 阈值过滤
-    cand.sort(key=lambda x: -x[0])                  # 重排
+    if topic:                                        # ← 主题过滤：防串味
+        cand = [(s, m) for s, m in cand if m["topic"] == topic]
+    cand = [c for c in cand if c[0] >= threshold]    # 阈值过滤
+    cand.sort(key=lambda x: -x[0])                   # 重排
     return [(round(s, 3), m["text"]) for s, m in cand[:top_k]]
 
 
@@ -63,10 +66,12 @@ if __name__ == "__main__":
     for q in ["用户偏好什么回复", "退款项目进展"]:
         print(f"q={q!r} →", recall(q))
 
-    hits = recall("用户偏好什么回复")
+    hits = recall("用户偏好什么回复", topic="pref")
     assert any("中文" in t for _, t in hits)
     # 过期的「英文」偏好不应被召回（时间衰减 + 未确认）
     assert all("英文" not in t for _, t in hits), "过期记忆被召回了！"
-    # 无关主题不应串进来
-    assert all("退款" not in t for _, t in recall("用户偏好什么回复"))
-    print("自测通过：过期与无关记忆都被挡住")
+    # 主题过滤挡住串味：不加 topic 时「退款项目」因字面重叠会被召回，加了就挡住
+    leaky = recall("用户偏好什么回复")
+    assert any("退款" in t for _, t in leaky), "这个例子本来就演示串味"
+    assert all("退款" not in t for _, t in hits), "加了 topic 过滤还串味"
+    print("自测通过：过期记忆被衰减挡住；串味被 topic 过滤挡住")
