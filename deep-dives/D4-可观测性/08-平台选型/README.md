@@ -7,10 +7,10 @@
 
 ## 卡片清单
 
-- [ ] `01-Langfuse-LangSmith-Braintrust对比.md` ★★
-- [ ] `02-自建vs平台的取舍维度.md` ★★
-- [ ] `03-最小自建方案.md` ★★
-- [ ] `04-多平台共存与迁移成本.md` ○
+- [x] `01-Langfuse-LangSmith-Braintrust对比.md` ★★
+- [x] `02-自建vs平台的取舍维度.md` ★★
+- [x] `03-最小自建方案.md` ★★
+- [x] `04-多平台共存与迁移成本.md` ○
 
 ## 完成标准
 
