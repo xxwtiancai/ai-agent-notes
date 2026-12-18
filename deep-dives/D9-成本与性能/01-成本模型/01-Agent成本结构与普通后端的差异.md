@@ -41,7 +41,7 @@
 
 ```python
 def task_cost(steps: int, tokens_per_step: int, price_in: float,
-              price_out: float, retry_factor: float = 1.0) -> float:
+              price_out: float = 0.0, retry_factor: float = 1.0) -> float:
     """每任务成本 = 步数 × 每步 token 成本 × 重试系数"""
     per_step = tokens_per_step * price_in
     return round(steps * per_step * retry_factor, 4)
