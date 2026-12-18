@@ -51,7 +51,7 @@ def metrics(should_trigger: set[str], triggered: set[str], correct: set[str]) ->
     return {"precision": round(p, 3), "recall": round(r, 3), "f1": round(f1, 3)}
 
 # 应触发 4 个；实际触发 5 个其中 3 个对
-m = metrics({"s1", "s2", "s3", "s4"}, {"s1", "s2", "s3", "s5"}, {"s1", "s2", "s3"})
+m = metrics({"s1", "s2", "s3", "s4"}, {"s1", "s2", "s3", "s5", "s6"}, {"s1", "s2", "s3"})
 print(m)
 assert m["precision"] == 0.6 and m["recall"] == 0.75
 # 反例：什么都触发 —— 召回 1.0，精确率惨不忍睹
