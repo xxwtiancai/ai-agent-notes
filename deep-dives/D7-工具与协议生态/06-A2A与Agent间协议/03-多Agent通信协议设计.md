@@ -52,10 +52,10 @@ def make_task(from_agent: str, to_agent: str, text: str,
 
 def validate_task(t: dict) -> list[str]:
     errs = []
-    for k in ("task_id", "from", "to", "parts", "status"):
+    for k in ("task_id", "from", "to", "status"):
         if not t.get(k):
             errs.append(f"缺少 {k}")
-    if not isinstance(t.get("parts"), list) or not t["parts"]:
+    if not isinstance(t.get("parts"), list) or not t.get("parts"):
         errs.append("parts 必须是非空数组")
     if t.get("status") not in {"submitted", "working", "completed", "failed", "canceled", "input_required"}:
         errs.append("非法状态")
