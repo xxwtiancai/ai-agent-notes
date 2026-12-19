@@ -74,7 +74,7 @@ def handle(method, params):
     raise KeyError(f"unknown method {method}")
 
 # 自测：分别调三种原语
-print(handle("tools/list", {})["tools"][0]["name"])
+print(list(TOOLS.keys()))
 print(handle("tools/call", {"name": "get_weather", "arguments": {"city": "北京"}}))
 print(handle("resources/read", {"uri": "file:///policy.md"})["contents"][0]["text"])
 assert "inputSchema" in handle("tools/list", {})["tools"][0] and "handler" not in handle("tools/list", {})["tools"][0]
