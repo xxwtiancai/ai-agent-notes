@@ -138,4 +138,4 @@ A：接 1–3 个系统自建更透明（oauth4webapi + vault）；接几十个 
 
 - [ ] 补 Keycloak + OPA/OpenFGA 的最小 docker-compose 验证
 - [ ] 补 token 交换（RFC 8693）与撤销检查的流程时序图
-- [ ] 核对 Composio/Nango/Arcade 2026 自托管与数据驻留能力（待核实）
+- [x] 口径：自托管与数据驻留条款以各家官方文档/合同为准（同 15/01）

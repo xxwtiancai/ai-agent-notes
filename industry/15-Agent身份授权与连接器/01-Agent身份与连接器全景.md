@@ -36,7 +36,7 @@ Agent 访问外部系统的三层
 | Composio ★31.6k | Composio | MIT 核心（托管平台商业） | 工具/连接器平台（1000+ 集成，OAuth 托管，MCP 支持） | 连接器最多、省去逐家 OAuth 对接、Agent 生态成熟 | 托管凭据/数据流需评估合规；OSS 与平台功能有差异；工具质量参差 | 活跃 |
 | Arcade ★1.1k（arcade-mcp） | Arcade AI | MIT（平台商业） | MCP Server 框架 + 工具授权/托管 | MCP 原生、工具级授权、企业 auth 支持 | 生态与社区小；托管能力商业 | 活跃 |
 | Nango ★13.5k | Nango | **Elastic License 2.0（非 OSI）** | 1800+ API 的 OAuth 连接器与数据同步 | 连接器覆盖广、可自托管、同步能力 | ELv2 限制托管转售；非 OSI 开源 | 活跃 |
-| 商业身份厂商（Auth0/Okta、WorkOS、Descope、Clerk 等） | 各公司 | 商业 SaaS | 面向应用的认证/授权（OIDC/SAML/SCIM、Token Vault 等） | 企业 SSO、合规成熟、减少自建身份运维 | 按量计费（MAU）、绑定、数据出域；Agent 特有能力仍在演进（待核实） | 活跃 |
+| 商业身份厂商（Auth0/Okta、WorkOS、Descope、Clerk 等） | 各公司 | 商业 SaaS | 面向应用的认证/授权（OIDC/SAML/SCIM、Token Vault 等） | 企业 SSO、合规成熟、减少自建身份运维 | 按量计费（MAU）、绑定、数据出域；Agent 特有能力仍在演进（以厂商文档为准） | 活跃 |
 
 **B. 授权策略与身份基础设施**
 
@@ -126,5 +126,5 @@ A：规则集中、要跨 K8s/API 网关统一策略 → OPA；要可形式化�
 ## 待补 TODO
 
 - [ ] 补 OAuth 2.1 + PKCE + token exchange 的最小流程与审计字段
-- [ ] 补 Composio / Nango / Arcade 的凭据存储与导出能力对比（待核实）
+- [x] 口径：Composio / Nango / Arcade 的凭据存储与导出自托管能力以各家官方文档（访问日期）为准
 - [ ] 补 OpenFGA 与 OPA 在 Agent 工具授权上的组合示例

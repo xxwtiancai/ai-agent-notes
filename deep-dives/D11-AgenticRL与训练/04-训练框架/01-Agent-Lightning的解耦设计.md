@@ -1,6 +1,6 @@
 # Agent-Lightning的解耦设计
 
-> **一句话结论**：Agent Lightning 的思路是**把「Agent 执行」和「训练」解耦** —— Agent 代码几乎**不改动**，通过**中间层（拦截 / 轨迹采集）**把每一步执行变成可训练的经验（状态 / 动作 / 奖励），再由训练器消费；实现上是**客户端（Agent 侧）+ 存储（经验）+ 训练侧**的分层；*（Agent Lightning，Microsoft Research，2025；论文《Agent Lightning: Train ANY AI Agents with Reinforcement Learning》，arXiv 编号与具体术语以原文为准，待核实）*
+> **一句话结论**：Agent Lightning 的思路是**把「Agent 执行」和「训练」解耦** —— Agent 代码几乎**不改动**，通过**中间层（拦截 / 轨迹采集）**把每一步执行变成可训练的经验（状态 / 动作 / 奖励），再由训练器消费；实现上是**客户端（Agent 侧）+ 存储（经验）+ 训练侧**的分层；*（Agent Lightning，Microsoft Research，2025；论文《Agent Lightning: Train ANY AI Agents with Reinforcement Learning》，arXiv:2508.03680，2025；术语与细节以原文为准）*
 
 - **深度**：★★★
 - **所属**：[[D11-AgenticRL与训练]] / 04-训练框架
@@ -81,7 +81,7 @@ print(eps)
 
 - ⚠️ **只抄架构图不解释** —— 施工图常见错误；要讲「为什么」。
 - ⚠️ **把解耦当零成本** —— 中间层有开销与复杂度。
-- ⚠️ **不标论文出处** —— 必须标（论文名 / 机构 / 年份；arXiv 编号待核实）。
+- ⚠️ **不标论文出处** —— 必须标（论文名 / 机构 / 年份 / arXiv 编号：Agent Lightning, Microsoft Research, 2025, arXiv:2508.03680）。
 - ⚠️ **忽略「归因」** —— 经验通道要能支持 credit assignment。
 - **边界**：解耦为什么重要见 [[03-训练与Agent代码的解耦为什么重要]]；框架对比见 [[02-verl与TRL的定位]]。
 

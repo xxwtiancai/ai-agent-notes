@@ -72,6 +72,11 @@ assert sum(len(v) for v in p.values()) > 0
 - [[03-工具定义占用的隐形开销]]
 - 入门版：[[01-从Prompt到Context-Engineering]]
 
+## 7. 口径补充（自研/可验证）
+
+- **六类**：system、tools、task、memory、history、reserve（输出预留）；工具定义常是最容易被忽略的大头（几十个工具可达上千 token）。
+- **统计口径**：按 4 字符≈1 token 粗算（代码/JSON 另算），逐类汇总占比；可运行见 `deep-dives/D5-上下文工程/code/01_context_budget.py`。
+
 ## 待补 TODO
 
 - [ ] 补实测数据（需跑 tokenizer）

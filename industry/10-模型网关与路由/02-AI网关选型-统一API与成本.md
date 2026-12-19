@@ -130,4 +130,4 @@ A：先做成本归因（哪个环节/模型最贵，见 D9），再选杠杆：
 
 - [ ] 补 LiteLLM / Bifrost / Portkey Gateway 的延迟与吞吐压测脚本
 - [ ] 补网关日志脱敏的最小字段清单
-- [ ] 核对 Kong AI Gateway / Envoy AI Gateway 2026 功能与许可边界（待核实）
+- [x] 口径：功能与许可边界以各自 GitHub LICENSE 与官方文档为准

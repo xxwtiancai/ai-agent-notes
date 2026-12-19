@@ -30,10 +30,11 @@ Agent 场景：按任务类型分层设 SLO（简单任务更严，长任务放�
 ```python
 def slo_ok(total, ok, target=0.99):
     ratio = ok / total
-    return {"达标": ratio >= target, "比例": round(ratio, 3), "预算剩余": round(1 - (1 - ratio), 3)}
+    return {"达标": ratio >= target, "比例": round(ratio, 4), "预算剩余": round(ratio - target, 4)}
 
-print(slo_ok(1000, 992))
-assert slo_ok(1000, 992)["达标"] is False
+print(slo_ok(1000, 985))
+assert slo_ok(1000, 985)["达标"] is False        # 98.5% < 99%：已超错误预算
+assert slo_ok(1000, 995)["达标"] is True and slo_ok(1000, 995)["预算剩余"] > 0
 ```
 
 ## 3. 变体与权衡
@@ -66,6 +67,13 @@ assert slo_ok(1000, 992)["达标"] is False
 - [[01-该设哪些告警指标]]
 - [[03-告警噪声控制]]
 - 入门版：[[06-告警与SLO]]
+
+## 7. 口径补充（自研/可验证）
+
+- **SLO 三件套**：指标（成功率/延迟/成本）、目标值（如「99% 请求在 30s 内完成」）、时间窗（7 天/30 天）。
+- **错误预算**：预算 = 1 − SLO，用完即冻结高风险变更（改 prompt/模型）；可参考 `deep-dives/D4-可观测性/code/06_alert.py` 的持续窗口/冷却机制做告警，而不是单点阈值。
+
+- **常见误区**：把 SLO 写成「零失败」——预算永远是 0，团队只能要么忽略告警、要么不敢发布；可接受的目标应留出明确预算。
 
 ## 待补 TODO
 

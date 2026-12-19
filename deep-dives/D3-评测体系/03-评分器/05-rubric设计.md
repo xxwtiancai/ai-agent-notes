@@ -76,6 +76,11 @@ assert grade({"正确性": False, "完整性": True, "格式": True}) is False
 - [[06-人工校准流程]]
 - 入门版：[[05-rubric设计]]
 
+## 7. 口径补充（自研/可验证）
+
+- **rubric 写法**：3–5 个独立维度、每维 1 个可判定描述（而非形容词堆叠），给出「0 分/满分」边界例句；总分用加权和而不是让 judge 拍总分。
+- **校准**：维度拆分后逐维算一致性；位置偏差用 A/B 互换检验（见 `deep-dives/D9-成本与性能/code/04_semantic_cache.py` 的反例思路与 `D3/code/04_judge_calibration.py`）。
+
 ## 待补 TODO
 
 - [ ] 补好 vs 差 rubric 的对照（≥3 组）

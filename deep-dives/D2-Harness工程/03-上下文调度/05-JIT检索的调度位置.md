@@ -29,13 +29,13 @@ JIT 的三个触发点（都在循环里）
 
 ```python
 class JITScheduler:
-    def __init__(self, max_per_turn=2): self.max_per_turn, self.cache = max_per_turn, {}
+    def __init__(self, max_per_turn=2): self.max_per_turn, self.cache, self.count = max_per_turn, {}, {}
 
     def maybe_retrieve(self, query, round_no, model_requested=False, keyword=False):
         if round_no > 1 and not (model_requested or keyword):
             return None                          # 非触发轮次不查
         if query in self.cache: return self.cache[query]   # 去重
-        if self.count.get(query, 0) >= 0: pass
+        self.count[query] = self.count.get(query, 0) + 1          # 记账：同一 query 的检索次数（用于限流/去重统计）
         out = f"检索结果({query})"; self.cache[query] = out
         return out
 

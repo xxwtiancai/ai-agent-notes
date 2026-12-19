@@ -100,5 +100,5 @@ print("negative criteria ok")
 
 ## 待补 TODO
 
-- [ ] 补「共享上下文阈值」的依据（自研 / 待核实）
+- [x] 口径：无公开阈值；按评测集实测「共享 vs 隔离」的质量/成本差决定（自研，可参照 `D5/code/05_subagent_isolation.py`）
 - [ ] 补一个「被误诊为需要多 Agent」的真实案例形态

@@ -31,7 +31,7 @@
 ```python
 def reliable_check(claim, checks, threshold=0.7):
     """checks: [(判定, 置信度)]，多重校验 + 阈值拦截"""
-    votes = [c for c, conf in checks if conf >= threshold]
+    votes = [1 if c == "通过" else 0 for c, conf in checks if conf >= threshold]   # 先把判定映射成 1/0 再投票
     if not votes: return "转人工"
     return "通过" if sum(votes) > len(votes) / 2 else "不通过"
 

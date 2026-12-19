@@ -68,8 +68,9 @@ def hybrid(goal, plan_llm, react_llm, validate, max_rounds=3):
 # 自测：第一轮校验失败，第二轮通过
 calls = {"n": 0}
 def react(stage, f): calls["n"] += 1; return "good" if calls["n"] == 2 else "bad"
-print(hybrid("x", lambda g, feedback=None: ["阶段A"], react, lambda r: (r == "good", "格式不对")))
-assert hybrid("x", lambda g, feedback=None: ["阶段A"], react, lambda r: (r == "good", "格式不对"))["阶段A"] == "good"
+res = hybrid("x", lambda g, feedback=None: ["阶段A"], react, lambda r: (r == "good", "格式不对"))
+print(res)
+assert res["阶段A"] == "good" and calls["n"] == 2      # 首次校验失败、重试一次通过
 ```
 
 ## 3. 变体与权衡

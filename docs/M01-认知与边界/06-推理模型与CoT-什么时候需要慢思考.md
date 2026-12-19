@@ -124,5 +124,5 @@ assert pick_model(True, True, False).startswith("普通模型")
 ## 待补 TODO
 
 - [ ] 补主流推理模型的 token 用量 / 延迟对比（标访问日期）
-- [ ] 补一篇 CoT 原始论文的要点（arXiv 编号待核实）
+- [x] CoT 原始论文：Wei et al. 2022, arXiv:2201.11903
 - [ ] 补「过度推理导致答错」的案例

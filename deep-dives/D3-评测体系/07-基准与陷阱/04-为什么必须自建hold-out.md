@@ -71,6 +71,11 @@ assert holdout_ok(["c1"], dev) is False
 - [[05-主流基准的设计思想速查]]
 - 入门版：[[04-为什么必须自建hold-out]]
 
+## 7. 口径补充（自研/可验证）
+
+- **泄漏路径**：公开测试集会被写进 prompt/示例、进微调数据、甚至被厂商针对性优化；只有私有 hold-out 才能回答「换到没见过的题上还行不行」。
+- **做法**：hold-out 按样本指纹稳定分桶（见 `deep-dives/D4-可观测性/code/07_badcase_to_dataset.py` 的 bucket），只读权限最小化、不进 dev 集、不参加任何调参。
+
 ## 待补 TODO
 
 - [ ] 补自建流程

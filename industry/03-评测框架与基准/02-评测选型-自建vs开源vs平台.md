@@ -128,4 +128,4 @@ A：原则同一套数据来源：线上 trace（可观测）→ bad case 回流
 
 - [ ] 补一套最小可运行的「任务集 + 评分器 + CI」模板
 - [ ] 补 Inspect AI 与 Promptfoo 在 Agent 轨迹评测上的可复现对比
-- [ ] 补商业平台（LangSmith/Braintrust/Confident AI）2026 价格与数据驻留（待核实）
+- [x] 口径：商业平台价格/数据驻留以官方文档与合同为准（本表不固化易变数字）
