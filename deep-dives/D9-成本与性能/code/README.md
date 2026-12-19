@@ -22,9 +22,9 @@ D9 / {子域编号} — 实验名
 
 ## 实验清单
 
-- [ ] `01_cost_model.py` —— 一次任务的 token / 延迟 / 成本构成拆解
-- [ ] `02_model_router.py` —— 大小模型路由 + 路由错误的兜底
-- [ ] `03_prompt_cache.py` —— prompt cache 命中率测试与优化
-- [ ] `04_semantic_cache.py` —— 语义缓存 + 失效处理
-- [ ] `05_budget_guard.py` —— 预警 + 硬上限 + 降级策略
-- [ ] `06_latency_opt.py` —— 流式 + 并行工具调用对 p95 的影响
+- [x] `01_cost_model.py` —— 一次任务的 token / 延迟 / 成本构成拆解
+- [x] `02_model_router.py` —— 大小模型路由 + 路由错误的兜底
+- [x] `03_prompt_cache.py` —— prompt cache 命中率测试与优化
+- [x] `04_semantic_cache.py` —— 语义缓存 + 失效处理
+- [x] `05_budget_guard.py` —— 预警 + 硬上限 + 降级策略
+- [x] `06_latency_opt.py` —— 流式 + 并行工具调用对 p95 的影响
