@@ -22,9 +22,9 @@ D8 / {子域编号} — 实验名
 
 ## 实验清单
 
-- [ ] `01_patterns.py` —— 五种协作模式各实现一个最小版
-- [ ] `02_decompose_dispatch.py` —— 任务分解 + 动态分派 + 失败回退
-- [ ] `03_communication.py` —— JSON 消息异步通信 + 结果回收 + 通信失败兜底
-- [ ] `04_isolation.py` —— 上下文 / 权限 / 存储三层隔离
-- [ ] `05_conflict.py` —— 结论不一致的处理（投票 / 仲裁 / 辩论）
-- [ ] `06_benefit_eval.py` —— **单 Agent vs 多 Agent 的对照实验**（含成本与成功率）
+- [x] `01_patterns.py` —— 五种协作模式各实现一个最小版
+- [x] `02_decompose_dispatch.py` —— 任务分解 + 动态分派 + 失败回退
+- [x] `03_communication.py` —— JSON 消息异步通信 + 结果回收 + 通信失败兜底
+- [x] `04_isolation.py` —— 上下文 / 权限 / 存储三层隔离
+- [x] `05_conflict.py` —— 结论不一致的处理（投票 / 仲裁 / 辩论）
+- [x] `06_benefit_eval.py` —— **单 Agent vs 多 Agent 的对照实验**（含成本与成功率）
