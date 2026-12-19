@@ -132,13 +132,13 @@
 
 ## 5. 实验清单（`code/`）
 
-- [ ] `01_threat_model.py` —— 威胁模型文档生成器（资产 / 攻击面 / 防线 / 残余风险）
-- [ ] `02_injection_defense.py` —— 直接 + 间接注入的分层防御
-- [ ] `03_indirect_injection.py` —— 构造"工具返回内容藏指令"的场景并防御
-- [ ] `04_permission_model.py` —— 最小权限 + 工具授权 + 越权检测
-- [ ] `05_hitl_gate.py` —— 审批流：高危操作拦截、暂存、恢复
-- [ ] `06_audit_log.py` —— 审计日志 + 越权监控
-- [ ] `07_redteam_dataset.py` —— 红队用例集 + 拦截率统计（**注意：payload 不入库**）
+- [x] `01_threat_model.py` —— 威胁模型文档生成器（资产 / 攻击面 / 防线 / 残余风险）
+- [x] `02_injection_defense.py` —— 直接 + 间接注入的分层防御
+- [x] `03_indirect_injection.py` —— 构造"工具返回内容藏指令"的场景并防御
+- [x] `04_permission_model.py` —— 最小权限 + 工具授权 + 越权检测
+- [x] `05_hitl_gate.py` —— 审批流：高危操作拦截、暂存、恢复
+- [x] `06_audit_log.py` —— 审计日志 + 越权监控
+- [x] `07_redteam_dataset.py` —— 红队用例集 + 拦截率统计（**注意：payload 不入库**）
 
 ## 6. 面试题映射
 
