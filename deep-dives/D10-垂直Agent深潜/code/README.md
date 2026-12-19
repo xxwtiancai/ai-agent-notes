@@ -22,9 +22,9 @@ D10 / {子域编号} — 实验名
 
 ## 实验清单
 
-- [ ] `01_coding_agent.py` —— 最小编码 Agent：读文件 → 改 → 跑测试 → 自我修复
-- [ ] `02_computer_use.py` —— 截图 → 动作 → 观察 的最小循环
-- [ ] `03_deep_research.py` —— 搜索规划 + 来源评估 + 带引用报告
-- [ ] `04_business_rules.py` —— 业务规则注入 + 拒答边界 + 转人工
-- [ ] `05_ops_gate.py` —— 只读 / 写操作分离 + 高危审批 + 回滚
-- [ ] `06_vertical_common.py` —— 跨场景的失败模式对比
+- [x] `01_coding_agent.py` —— 最小编码 Agent：读文件 → 改 → 跑测试 → 自我修复
+- [x] `02_computer_use.py` —— 截图 → 动作 → 观察 的最小循环
+- [x] `03_deep_research.py` —— 搜索规划 + 来源评估 + 带引用报告
+- [x] `04_business_rules.py` —— 业务规则注入 + 拒答边界 + 转人工
+- [x] `05_ops_gate.py` —— 只读 / 写操作分离 + 高危审批 + 回滚
+- [x] `06_vertical_common.py` —— 跨场景的失败模式对比

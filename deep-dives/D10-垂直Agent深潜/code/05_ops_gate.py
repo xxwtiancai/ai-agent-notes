@@ -29,7 +29,7 @@ class OpsEnv:
 
     def rollback(self, sid):
         self.state = copy.deepcopy(self.snapshots[sid])
-        self.audit.append(("rollback", sid, dict(self.state)))
+        self.audit.append(("rollback_op", "rollback", {"snapshot": sid, "restored": dict(self.state)}))
 
 
 def run_plan(env, plan, approvals=None, confirm=None):
