@@ -22,9 +22,9 @@ D11 / {子域编号} — 实验名
 
 ## 实验清单
 
-- [ ] `01_finetune_decision.py` —— 微调 / 提示工程 / RAG 的决策检查表（可执行的判据）
-- [ ] `02_trajectory_collect.py` —— 轨迹收集与清洗
-- [ ] `03_sft_minimal.py` —— 最小 SFT 流程（轨迹 → 数据集 → 训练）
-- [ ] `04_reward_design.py` —— 奖励函数设计 + reward hacking 演示
-- [ ] `05_eval_before_after.py` —— 训练前后评测对比 + 退化检测
-- [ ] `06_grpo_minimal.py` —— GRPO 最小实现（算力允许时）
+- [x] `01_finetune_decision.py` —— 微调 / 提示工程 / RAG 的决策检查表（可执行的判据）
+- [x] `02_trajectory_collect.py` —— 轨迹收集与清洗
+- [x] `03_sft_minimal.py` —— 最小 SFT 流程（轨迹 → 数据集 → 训练）
+- [x] `04_reward_design.py` —— 奖励函数设计 + reward hacking 演示
+- [x] `05_eval_before_after.py` —— 训练前后评测对比 + 退化检测
+- [x] `06_grpo_minimal.py` —— GRPO 最小实现（算力允许时）
