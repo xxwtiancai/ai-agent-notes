@@ -3,57 +3,41 @@
 > **原则**：每个实验都必须能独立跑起来，且**不 import 任何 agent 框架**（Day 2 之前）。
 > 宁短勿全 —— 模板代码的目的是"能改坏、能验证、能带走"，不是"功能完整"。
 
-## 目录规划
+## 目录现状（以磁盘为准，2026-12-19 核对）
 
 ```
 code/
-├── M01/                     # 认知：augmented LLM / 五种 workflow 模式
-│   ├── augmented_llm.py
-│   ├── workflow_chaining.py
-│   ├── workflow_routing.py
-│   ├── workflow_parallel.py
-│   ├── workflow_orchestrator.py
-│   └── workflow_evaluator.py
-├── M02/                     # 内核：手写 Loop（★ 最重要）
-│   ├── react_agent.py            # 不依赖框架的 ReAct
-│   ├── plan_execute.py
-│   ├── reflection.py
-│   └── loop_guard.py             # 死循环三层防护
-├── M03/                     # 工具与协议
-│   ├── function_calling.py
-│   ├── tool_robustness.py        # 校验/重试/超时/幂等
-│   ├── tool_output_trim.py       # 大结果裁剪与落盘
-│   ├── mcp_server.py             # 一个真实 MCP Server
-│   └── skills_progressive.py     # 渐进式披露
-├── M04/                     # 上下文工程
-│   ├── context_budget.py         # 上下文预算表
-│   ├── compaction.py             # 带不可压缩清单的压缩器
-│   ├── notes_externalize.py      # 结构化笔记
-│   └── big_result_offload.py
-├── M05/                     # 记忆与状态
+├── M01/
+│   ├── workflows.py
+├── M02/
+│   ├── loop_guard.py
+│   ├── react_agent.py
+├── M03/
+│   ├── mcp_server.py
+│   ├── tool_output_trim.py
+├── M04/
+│   ├── compaction.py
+├── M05/
 │   ├── memory_layers.py
-│   ├── write_policy.py           # 写入判据
-│   ├── recall_policy.py          # 召回 + 阈值 + 防污染
-│   └── checkpoint_resume.py
-├── M06/                     # RAG
-│   ├── hybrid_search.py          # BM25 + 向量
-│   ├── rerank.py
-│   └── rag_eval.py               # 召回@K / Faithfulness
-├── M07/                     # Harness（复用 ../deepseek-harness 等源码）
-│   ├── mini_harness.py           # 自己实现一个最小 harness
-│   └── event_log_replay.py       # 事件溯源与回放
-├── M08/                     # 编排
-│   ├── langgraph_state.py        # checkpoint + interrupt
-│   ├── multi_agent_supervisor.py
-│   └── isolation.py              # 上下文/权限/存储三层隔离
-└── M09/                     # 评测 / 可观测 / 安全 / 成本
-    ├── eval_harness.py           # 三层指标 + 评测集
-    ├── llm_judge.py
-    ├── tracing.py                # trace / span / 成本归因
-    ├── injection_defense.py      # 直接 + 间接注入
-    ├── sandbox.py
-    └── budget_guard.py           # 预算护栏 + 模型路由
+│   ├── write_recall_policy.py
+├── M06/
+│   ├── hybrid_search.py
+├── M07/
+│   ├── mini_harness.py
+├── M08/
+│   ├── langgraph_state.py
+├── M09/
+│   ├── budget_guard.py
+│   ├── eval_harness.py
+│   ├── injection_defense.py
+│   ├── llm_judge.py
+│   ├── tracing.py
+└── README.md
 ```
+
+已实现 16 个实验（上表）。规划中但尚未实现：`M03/function_calling.py`、`M03/tool_robustness.py`、`M03/skills_progressive.py`、`M04/context_budget.py`、`M04/notes_externalize.py`、`M04/big_result_offload.py`、`M05/write_policy.py`、`M05/checkpoint_resume.py`、`M06/rerank.py`、`M06/rag_eval.py`、`M07/event_log_replay.py`、`M08/multi_agent_supervisor.py`、`M08/isolation.py`、`M09/sandbox.py`。
+
+每个已实现实验都可用 `python code/<Mxx>/<file>.py` 直接跑（纯标准库，带 assert 自测）。
 
 ## 每个实验的写法约定
 

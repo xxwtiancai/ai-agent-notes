@@ -108,7 +108,7 @@ assert any("中文" in t for _, t in recall("用户偏好什么回复"))
 - [[05-长期记忆vsRAG-区别与架构差异]]
 - [[06-记忆治理-溯源过期纠错用户可见]]
 - 深潜层：[[D1-记忆系统]]（召回与注入）
-- 关联实验：`code/M05/recall_policy.py`
+- 关联实验：`code/M05/write_recall_policy.py`
 
 ## 待补 TODO
 

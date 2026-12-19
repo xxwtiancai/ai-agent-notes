@@ -11,12 +11,12 @@
 - [ ] 读 Anthropic《Building effective agents》+ 写卡片 01、02、03
 - [ ] 读 OpenAI《A Practical Guide to Building Agents》（对照视角）
 - [ ] 写卡片 05（LLM 底座）、07（失败模式总览）
-- [ ] 跑 `code/M01/` 五种 workflow 模式
+- [ ] 跑 `code/M01/workflows.py`（五种 workflow 模式）
 - [ ] 刷面试题链 0（9 题）
 
 ## 今日产出
 - 卡片：`docs/M01-认知与边界/01..03,05,07`
-- 代码：`code/M01/`
+- 代码：`code/M01/workflows.py`
 
 ## 验收
 - [ ] 15 秒讲清 Agent 与 Chatbot 的区别
