@@ -35,7 +35,28 @@ code/
 └── README.md
 ```
 
-已实现 16 个实验（上表）。规划中但尚未实现：`M03/function_calling.py`、`M03/tool_robustness.py`、`M03/skills_progressive.py`、`M04/context_budget.py`、`M04/notes_externalize.py`、`M04/big_result_offload.py`、`M05/write_policy.py`、`M05/checkpoint_resume.py`、`M06/rerank.py`、`M06/rag_eval.py`、`M07/event_log_replay.py`、`M08/multi_agent_supervisor.py`、`M08/isolation.py`、`M09/sandbox.py`。
+已实现 16 个实验（上表）。
+
+**原规划中未放进 `code/` 的 14 个实验，已在 `deep-dives/*/code/` 落地**（根 `code/` 只保留入门版的最小模板，避免两处重复造轮子；深潜版更完整、带自测与对照）：
+
+| 原规划（根 `code/`） | 已落地位置（深潜可运行实验） |
+|---|---|
+| `M03/function_calling.py` | `deep-dives/D7-工具与协议生态/code/01_function_calling.py` |
+| `M03/tool_robustness.py` | `deep-dives/D7-工具与协议生态/code/07_robustness.py` |
+| `M03/skills_progressive.py` | `deep-dives/D7-工具与协议生态/code/05_skills_progressive.py` |
+| `M04/context_budget.py` | `deep-dives/D5-上下文工程/code/01_context_budget.py` |
+| `M04/notes_externalize.py` | `deep-dives/D5-上下文工程/code/04_notes_externalize.py` |
+| `M04/big_result_offload.py` | `deep-dives/D5-上下文工程/code/02_compression.py`（检索外置 + 指针） |
+| `M05/write_policy.py` | `deep-dives/D1-记忆系统/code/02_write_policy.py` |
+| `M05/checkpoint_resume.py` | `deep-dives/D2-Harness工程/code/02_event_log_replay.py`（状态重建与恢复） |
+| `M06/rerank.py` | `deep-dives/D5-上下文工程/code/06_jit_retrieval.py`（排序/按需读取） |
+| `M06/rag_eval.py` | `deep-dives/D3-评测体系/code/03_graders.py` |
+| `M07/event_log_replay.py` | `deep-dives/D2-Harness工程/code/02_event_log_replay.py` |
+| `M08/multi_agent_supervisor.py` | `deep-dives/D8-多智能体系统/code/01_patterns.py` |
+| `M08/isolation.py` | `deep-dives/D8-多智能体系统/code/04_isolation.py` |
+| `M09/sandbox.py` | `deep-dives/D2-Harness工程/code/03_policy_pipeline.py`（权限-审批-沙箱管道层） |
+
+> 深潜共 11 个分支 70 个实验（清单见各分支 `deep-dives/D*/code/README.md`），全部纯标准库、带 assert 自测、可独立运行；均已实跑通过（核对日期 2026-12-19）。
 
 每个已实现实验都可用 `python code/<Mxx>/<file>.py` 直接跑（纯标准库，带 assert 自测）。
 
