@@ -121,12 +121,12 @@
 
 ## 5. 实验清单（`code/`）
 
-- [ ] `01_dataset.py` —— 20 条评测集（正常 12 + 边界 4 + 已知失败 4）
-- [ ] `02_metrics.py` —— 三层指标的采集与汇总
-- [ ] `03_graders.py` —— 一个代码评分器 + 一个 LLM-judge（含 rubric）
-- [ ] `04_judge_calibration.py` —— 人工标注 10 条，对比 LLM-judge，量化偏差
-- [ ] `05_error_analysis.py` —— 读轨迹 → 归类 → 输出失败簇分布
-- [ ] `06_regression_gate.py` —— 回归门禁：对比基线，掉了就退出非零
+- [x] `01_dataset.py` —— 20 条评测集（正常 12 + 边界 4 + 已知失败 4）
+- [x] `02_metrics.py` —— 三层指标的采集与汇总
+- [x] `03_graders.py` —— 一个代码评分器 + 一个 LLM-judge（含 rubric）
+- [x] `04_judge_calibration.py` —— 人工标注 10 条，对比 LLM-judge，量化偏差
+- [x] `05_error_analysis.py` —— 读轨迹 → 归类 → 输出失败簇分布
+- [x] `06_regression_gate.py` —— 回归门禁：对比基线，掉了就退出非零
 
 ## 6. 面试题映射
 
