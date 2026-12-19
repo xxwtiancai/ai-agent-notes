@@ -26,4 +26,6 @@
 
 ## 笔记清单
 
-- [ ] （待补，按分支 README 第 4 节的 P0 顺序写）
+- [x] [Anthropic_2024_building-effective-agents](Anthropic_2024_building-effective-agents.md) —— 精读笔记（2026-12-19，含「一句话结论 / 核心机制 / 数据与实验 / 可迁移结论 / 局限」五段结构）
+- [x] [Anthropic_OpenAI_2025_pricing-and-prompt-cache](Anthropic_OpenAI_2025_pricing-and-prompt-cache.md) —— 精读笔记（2026-12-19，含「一句话结论 / 核心机制 / 数据与实验 / 可迁移结论 / 局限」五段结构）
+- [x] [Yao_2023_ReAct](Yao_2023_ReAct.md) —— 精读笔记（2026-12-19，含「一句话结论 / 核心机制 / 数据与实验 / 可迁移结论 / 局限」五段结构）

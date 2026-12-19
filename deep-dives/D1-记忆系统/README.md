@@ -98,7 +98,7 @@
 
 **P2 课程**：Hugging Face AI Agents Course 的 memory 章节
 
-**待补**：把 P0 三篇的精读笔记放进 `refs/`
+> P0 三篇的精读笔记已写入 `refs/`（Packer_2023_MemGPT / Anthropic_2025_effective-context-engineering / Mem0_2025_design-docs）。
 
 ## 5. 实验清单（`code/`）
 

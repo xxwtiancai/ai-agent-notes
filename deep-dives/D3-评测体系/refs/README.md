@@ -26,4 +26,6 @@
 
 ## 笔记清单
 
-- [ ] （待补，按分支 README 第 4 节的 P0 顺序写）
+- [x] [Anthropic_2025_demystifying-evals](Anthropic_2025_demystifying-evals.md) —— 精读笔记（2026-12-19，含「一句话结论 / 核心机制 / 数据与实验 / 可迁移结论 / 局限」五段结构）
+- [x] [Ng_2025_agentic-ai-error-analysis](Ng_2025_agentic-ai-error-analysis.md) —— 精读笔记（2026-12-19，含「一句话结论 / 核心机制 / 数据与实验 / 可迁移结论 / 局限」五段结构）
+- [x] [RAGAS_2025_docs](RAGAS_2025_docs.md) —— 精读笔记（2026-12-19，含「一句话结论 / 核心机制 / 数据与实验 / 可迁移结论 / 局限」五段结构）

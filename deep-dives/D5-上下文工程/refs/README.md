@@ -26,4 +26,6 @@
 
 ## 笔记清单
 
-- [ ] （待补，按分支 README 第 4 节的 P0 顺序写）
+- [x] [Anthropic_2025_effective-context-engineering](Anthropic_2025_effective-context-engineering.md) —— 精读笔记（2026-12-19，含「一句话结论 / 核心机制 / 数据与实验 / 可迁移结论 / 局限」五段结构）
+- [x] [Anthropic_2026_new-rules-of-context-engineering](Anthropic_2026_new-rules-of-context-engineering.md) —— 精读笔记（2026-12-19，含「一句话结论 / 核心机制 / 数据与实验 / 可迁移结论 / 局限」五段结构）
+- [x] [Liu_2024_lost-in-the-middle](Liu_2024_lost-in-the-middle.md) —— 精读笔记（2026-12-19，含「一句话结论 / 核心机制 / 数据与实验 / 可迁移结论 / 局限」五段结构）
