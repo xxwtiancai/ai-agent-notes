@@ -70,6 +70,11 @@ def self_rag(question, retrieve, grade, answer):
 print(agentic_rag("你好", lambda q: False, lambda q: [], lambda q, d: "不需要检索"))
 print(self_rag("年假几天", lambda q: ["年假 5 天", "天气晴"], lambda d, q: 0.9 if "年假" in d else 0.1,
                lambda q, d: f"根据 {d}"))
+assert agentic_rag("你好", lambda q: False, lambda q: [], lambda q, d: "不需要检索") == "不需要检索"
+kept = self_rag("年假几天", lambda q: ["年假 5 天", "天气晴"], lambda d, q: 0.9 if "年假" in d else 0.1,
+                lambda q, d: f"根据 {d}")
+assert "年假 5 天" in kept and "天气晴" not in kept       # 自评低相关的片段被过滤
+assert self_rag("x", lambda q: ["a"], lambda d, q: 0.1, lambda q, d: "答") == "无法确定（检索无相关内容）"
 ```
 
 ## 3. 变体与权衡

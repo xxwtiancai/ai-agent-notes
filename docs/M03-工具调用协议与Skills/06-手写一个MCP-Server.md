@@ -77,6 +77,14 @@ def handle(method, params):
 print(handle("tools/list", {})["tools"][0]["name"])
 print(handle("tools/call", {"name": "get_weather", "arguments": {"city": "北京"}}))
 print(handle("resources/read", {"uri": "file:///policy.md"})["contents"][0]["text"])
+assert "inputSchema" in handle("tools/list", {})["tools"][0] and "handler" not in handle("tools/list", {})["tools"][0]
+assert "晴" in handle("tools/call", {"name": "get_weather", "arguments": {"city": "北京"}})["content"][0]["text"]
+assert "年假" in handle("resources/read", {"uri": "file:///policy.md"})["contents"][0]["text"]
+try:
+    handle("tools/call", {"name": "nope", "arguments": {}})
+    raise SystemExit("未知工具应抛错")
+except KeyError:
+    pass
 ```
 
 ## 3. 变体与权衡

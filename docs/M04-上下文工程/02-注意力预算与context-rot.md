@@ -61,6 +61,8 @@ for pos in ("head", "middle", "tail"):
     p = make_prompt("必须用 JSON 回复", ["无关内容"] * 50, pos)
     print(pos, "→ 遵守概率", fake_attention(len(p), pos))
 print("结论：关键约束不要埋在中间（数字为示意，实际需用真实模型实测）")
+assert fake_attention(0, "middle") < fake_attention(0, "head") == fake_attention(0, "tail")
+assert make_prompt("C", ["a", "b", "c", "d"], "middle").splitlines().index("C") == 2
 ```
 
 ## 3. 变体与权衡

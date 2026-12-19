@@ -69,6 +69,24 @@ class MiniHarness:
         if tool in self.state.get("denied", set()):
             raise PermissionError(tool)
         return True
+
+# 自测：终止与事件落盘；被拒工具抛 PermissionError
+class _T:
+    def schemas(self): return []
+    def call(self, t, a): return "obs"
+class _O:
+    def __init__(self, final=False): self.is_final, self.text, self.tool, self.args = final, "完成", "search", {}
+class _L:
+    def __call__(self, ctx, schemas): return _O(final=True)
+class _L2:
+    def __call__(self, ctx, schemas): return _O(final=False)
+st = {"events": [], "goal": "g"}
+assert MiniHarness(_L(), _T(), st).run("目标X") == "完成" and st["events"][0] == ("goal", "目标X")
+try:
+    MiniHarness(_L2(), _T(), {"events": [], "goal": "g", "denied": {"search"}}).run("g")
+    raise SystemExit("应抛权限错误")
+except PermissionError:
+    pass
 ```
 
 ## 3. 变体与权衡

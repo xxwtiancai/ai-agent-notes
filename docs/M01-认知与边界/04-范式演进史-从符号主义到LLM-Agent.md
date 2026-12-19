@@ -53,6 +53,12 @@ def llm_agent(order, llm, refund_api):
                f"可调用 refund_api 核实；返回退款或拒绝")
 
 print("同一个需求，三代范式的差别：规则写不完 → 场景窄 → 要可靠兜底")
+
+# 自测：三种范式在同一订单上给出结论
+assert symbolic({"days": 3, "used": False}) == "退款"
+assert symbolic({"days": 9, "used": True}) == "拒绝"
+assert rl({"days_tag": "7天内", "used_tag": "未使用"}) == "退款"
+assert "refund_api" in llm_agent({"id": 1}, lambda p: p, None)   # 把目标与约束一起交给模型
 ```
 
 ## 3. 变体与权衡

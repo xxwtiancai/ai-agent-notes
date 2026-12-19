@@ -67,6 +67,26 @@ def loop(state, llm, tools, *, persist="eventlog", interrupt="checkpoint", max_s
     return "达到最大步数"
 
 print("三套主循环骨架相同；差异在 persist / interrupt / 状态模型 三处")
+
+# 自测：注入桩件把循环跑通——一次完成、一次走工具再完成
+def build_context(s): return "ctx"
+def persist_state(*a): pass
+def is_interrupted(): return False
+def save_checkpoint(*a): return "ckpt"
+class _Tools:
+    def schemas(self): return []
+    def call(self, t, a): return "obs"
+class _Out:
+    def __init__(self, f): self.is_final, self.text, self.tool, self.args = f, "done", "search", {}
+class _LLM:
+    def __init__(self, outs): self.outs = outs
+    def __call__(self, ctx, sch): return self.outs.pop(0)
+class _State:
+    def __init__(self): self.events = []
+s1 = _State()
+assert loop(s1, _LLM([_Out(True)]), _Tools()) == "done"
+s2 = _State()
+assert loop(s2, _LLM([_Out(False), _Out(True)]), _Tools()) == "done" and s2.events == [("tool", "search", "obs")]
 ```
 
 ## 3. 变体与权衡

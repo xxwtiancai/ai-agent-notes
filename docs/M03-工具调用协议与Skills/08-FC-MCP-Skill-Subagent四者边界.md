@@ -74,6 +74,10 @@ print("① FC →", fc_call(mo))
 print("② MCP →", mcp_route(server, name, args))
 print("③ Skill →", skill_load({"export_report": {"full_text": "用法：export_report(month)"}}, "export_report"))
 print("④ Subagent →", subagent_run("汇总本月数据", lambda t: {"conclusion": "已完成"}))
+assert name == "export_report" and mcp_route(server, name, args) == "export_report 导出完成"
+assert skill_load({"export_report": {"full_text": "用法"}}, "export_report") == "用法"
+assert skill_load({}, "nope") is None
+assert subagent_run("t", lambda t: {"conclusion": "ok"}) == "ok"   # 只回收结论
 ```
 
 ## 3. 变体与权衡

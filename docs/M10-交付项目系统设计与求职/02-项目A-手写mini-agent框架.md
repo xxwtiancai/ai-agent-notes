@@ -53,6 +53,16 @@ class MiniAgent:
         return "达到最大步数"
 
 print("项目 A 的意义：每一层都自己写过 —— 面试问「框架替你做了什么」时能答")
+
+# 自测：工具调用→回灌→终止；未知工具名返回可读错误而不是崩溃
+class _L:
+    def __init__(self, outs): self.outs = outs
+    def __call__(self, goal, events, tools): return self.outs.pop(0)
+a = MiniAgent(_L([{"type": "tool", "tool": "搜", "args": {"q": 1}}, {"type": "final", "text": "完成"}]),
+              {"搜": lambda q: f"结果{q}"})
+assert a.run("查一下") == "完成" and a.events[0]["obs"] == "结果1"
+a2 = MiniAgent(_L([{"type": "tool", "tool": "不存在", "args": {}}, {"type": "final", "text": "ok"}]), {})
+assert a2.run("x") == "ok" and a2.events[0]["obs"].startswith("未知工具")
 ```
 
 ## 3. 变体与权衡

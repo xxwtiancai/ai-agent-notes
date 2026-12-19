@@ -46,7 +46,10 @@ def call(tool, args, fn):
     for f in h.after: out = f(tool, out)
     return out
 
-print(call("search", {"q": "x"}, lambda t, a: "结果" * 40))
+out = call("search", {"q": "x"}, lambda t, a: "结果" * 40)
+print(out)
+assert len(out) == 50                       # after 钩子把输出裁到 50 字符
+assert len(h.before) == 1 and len(h.after) == 1
 ```
 
 ## 3. 变体与权衡

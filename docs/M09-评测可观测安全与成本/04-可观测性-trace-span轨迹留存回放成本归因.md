@@ -46,12 +46,20 @@ import time
 
 class Tracer:
     def __init__(self): self.traces = {}
-    def start_trace(self, tid): self.traces[tid] = {"spans": [], "events": []; }
+    def start_trace(self, tid): self.traces[tid] = {"spans": [], "events": []}
     def span(self, tid, name, fn):
         t0 = time.time(); out = fn(); dt = time.time() - t0
         self.traces[tid]["spans"].append({"name": name, "耗时": round(dt, 3)})
         return out
     def event(self, tid, kind, payload): self.traces[tid]["events"].append({"kind": kind, "payload": payload})
+
+# 自测：span 有返回值与耗时，event 挂到同一条 trace 上
+tr = Tracer()
+tr.start_trace("t1")
+assert tr.span("t1", "llm", lambda: 42) == 42
+tr.event("t1", "cache", {"hit": True})
+assert tr.traces["t1"]["spans"][0]["name"] == "llm" and tr.traces["t1"]["spans"][0]["耗时"] >= 0
+assert tr.traces["t1"]["events"][0]["kind"] == "cache"
 ```
 
 （上面是示意骨架；完整可运行版见 `code/M09/tracing.py`。）

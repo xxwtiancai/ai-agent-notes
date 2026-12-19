@@ -42,12 +42,13 @@ def failure_table(records):
         print(f"{reason:<24} {n:>3} 次  {n/total:>5.1%}")
     return c
 
-failure_table([
+c = failure_table([
     {"ok": True, "reason": ""},
     {"ok": False, "reason": "推理链正确但答案错"},
     {"ok": False, "reason": "幻觉（编造事实）"},
     {"ok": False, "reason": "工具不返回有用信息"},
 ])
+assert sum(c.values()) == 3 and max(c.values()) == 1      # 只统计失败，成功样本不计入
 ```
 
 ## 3. 变体与权衡

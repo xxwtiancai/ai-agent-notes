@@ -71,6 +71,16 @@ def evaluator(generate_fn, criteria, max_rounds=3):
     return out                                                # 有出口，不会死循环
 
 print("五种模式都是代码定路径；Agent 才会让模型定下一步")
+
+# 自测：注入一个确定性的 llm，五种模式都能跑通
+llm = lambda p: "通过" if ("评审" in p or "修正" in p) else ("refund" if "分类" in p else "继续")
+handle_refund = lambda q: "refund:" + q
+handle_bug = lambda q: "bug:" + q
+handle_other = lambda q: "other:" + q
+assert chaining("x") == "通过"
+assert routing("我要退款") == "refund:我要退款"
+assert parallel("r") == "继续" and orchestrator("g") == "继续"
+assert evaluator(lambda: "初稿", "达标", max_rounds=2) == "初稿"
 ```
 
 ## 3. 变体与权衡

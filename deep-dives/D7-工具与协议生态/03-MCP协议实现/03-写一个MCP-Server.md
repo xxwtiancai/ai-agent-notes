@@ -111,6 +111,12 @@ def main():
         sys.stdout.flush()
 
 if __name__ == "__main__":
+    # 自测（不启动 stdio 循环时直接验证 handle）
+    assert handle("tools/call", {"name": "search_orders", "arguments": {"phone_tail": "1234"}})["content"][0]["text"].find("SO-1") >= 0
+    assert handle("tools/call", {"name": "nope", "arguments": {}})["isError"] is True
+    assert handle("notifications/initialized", {}) is None
+    assert handle("prompts/get", {"arguments": {"ticket_id": "T1"}})["messages"][0]["role"] == "user"
+    assert len(handle("tools/list", {})["tools"]) == 2
     main()
 ```
 

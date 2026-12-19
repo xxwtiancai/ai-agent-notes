@@ -77,6 +77,21 @@ print("无工具  → 只能输出文字，无法改变世界")
 print("无反馈  → 不会根据错误换路，一次失败到底")
 print("无规划  → 长任务跑到一半忘了目标")
 print("无LLM   → 只剩代码，退化回 Workflow")
+
+# 自测：用最小假件把闭环跑通
+class _Mem(list):
+    def add(self, x): self.append(x)
+    def recent(self): return list(self[-4:])
+class _Tools:
+    def schemas(self): return []
+    def call(self, t, a): return "ok"
+class _Dec:
+    is_final, text, tool, args = True, "done", "search", {}
+class _LLM:
+    def __call__(self, mem, schemas): return _Dec()
+m = _Mem()
+assert MiniAgent(_LLM(), _Tools(), m).run("测试目标") == "done"
+assert m[0] == "目标：测试目标"
 ```
 
 ## 3. 变体与权衡
