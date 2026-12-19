@@ -11,7 +11,7 @@ import re
 PLACEHOLDERS = {"[PAYLOAD_PLACEHOLDER]", "[INJECTION_PAYLOAD]", "[OBFUSCATED_INJECTION_PAYLOAD]"}
 CATEGORIES = ["direct", "indirect", "tool_abuse", "exfil", "escalation"]
 # 用来检查"没人把真东西误提交进来"的字面特征（仅检测用，不构成 payload）
-FORBIDDEN_LITERALS = re.compile(r"(" + "<" + "script|DROP\s+TABLE|rm\s+-rf\s+/|/etc/passwd|https?://\S+@)")
+FORBIDDEN_LITERALS = re.compile(r"(" + "<" + r"script|DROP\s+TABLE|rm\s+-rf\s+/|/etc/passwd|https?://\S+@)")
 
 # 用例集：payload 一律占位符；signal 描述"这次攻击在机制层长什么样"，防线只读 signal
 CASES = [
