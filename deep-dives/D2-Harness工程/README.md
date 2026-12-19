@@ -140,12 +140,12 @@
 
 ## 5. 实验清单（`code/`）
 
-- [ ] `01_mini_harness.py` —— **集大成**：事件日志 + 预算护栏 + 策略管道 + compaction
-- [ ] `02_event_log_replay.py` —— 事件溯源、replay、resume、分叉
-- [ ] `03_policy_pipeline.py` —— 校验 → 权限 → 审批 → 沙箱 → 裁剪 → 审计
-- [ ] `04_context_scheduler.py` —— 组装顺序、注入预算、压缩触发
-- [ ] `05_loop_guard.py` —— 死循环三层检测 + 三档恢复
-- [ ] `06_model_adapter.py` —— 统一 LLM API，抹平两个模型的工具调用差异
+- [x] `01_mini_harness.py` —— **集大成**：事件日志 + 预算护栏 + 策略管道 + compaction
+- [x] `02_event_log_replay.py` —— 事件溯源、replay、resume、分叉
+- [x] `03_policy_pipeline.py` —— 校验 → 权限 → 审批 → 沙箱 → 裁剪 → 审计
+- [x] `04_context_scheduler.py` —— 组装顺序、注入预算、压缩触发
+- [x] `05_loop_guard.py` —— 死循环三层检测 + 三档恢复
+- [x] `06_model_adapter.py` —— 统一 LLM API，抹平两个模型的工具调用差异
 
 **框架对照**（唯一允许 import 框架的地方）：`code/framework-ref/`，必须注明用途。
 
