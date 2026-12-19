@@ -2,7 +2,7 @@
 
 > 类型：综述论文（arXiv:2509.02547；TMLR 出版）
 > 一手出处：https://arxiv.org/abs/2509.02547 （Zhang, Geng, Yu 等，"The Landscape of Agentic Reinforcement Learning for LLMs: A Survey"，v1 2025-09-02，v5 2026-04-17）
-> 对应卡片：[[01-Agentic-RL综述的核心结论]]、[[02-500篇研究的分类框架]]、[[03-开放问题与值得跟的方向]]；分级：P0
+> 对应卡片：[[01-Agentic-RL综述的核心结论]]]]、[[02-500篇研究的分类框架]]]]、[[03-开放问题与值得跟的方向]]]]；分级：P0
 > 精读日期：2026-12-19
 
 ## 一句话结论

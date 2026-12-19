@@ -2,7 +2,7 @@
 
 > 类型：开源项目官方文档
 > 一手出处：Langfuse 文档（langfuse.com/docs，2025 版；开源仓库 langfuse/langfuse）
-> 对应卡片：[[01-三层模型定义与区别]]、[[01-最小必要字段清单]]、[[01-bad-case回流闭环]]、[[01-Langfuse-LangSmith-Braintrust对比]]；分级：P0
+> 对应卡片：[[01-三层模型定义与区别]]]]、[[01-最小必要字段清单]]]]、[[01-bad-case回流闭环]]]]、[[01-Langfuse-LangSmith-Braintrust对比]]]]；分级：P0
 > 精读日期：2026-12-19
 
 ## 一句话结论

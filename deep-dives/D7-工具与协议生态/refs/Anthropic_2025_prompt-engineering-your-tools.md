@@ -2,7 +2,7 @@
 
 > 类型：工程博客附录（《Building effective agents》附录 2）
 > 一手出处：Anthropic《Building effective agents》附录 "Prompt engineering your tools"（2024-12/2025）
-> 对应卡片：[[01-ACI即Agent-Computer-Interface]]、[[02-命名与描述的写法]]、[[04-错误信息可行动]]、[[05-工具输出格式设计]]；分级：P0
+> 对应卡片：[[01-ACI即Agent-Computer-Interface]]]]、[[02-命名与描述的写法]]]]、[[04-错误信息可行动]]]]、[[05-工具输出格式设计]]]]；分级：P0
 > 精读日期：2026-12-19
 
 ## 一句话结论

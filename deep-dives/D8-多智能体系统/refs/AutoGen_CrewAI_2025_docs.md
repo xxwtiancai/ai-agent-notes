@@ -2,7 +2,7 @@
 
 > 类型：开源框架官方文档（两篇合并阅读）
 > 一手出处：Microsoft AutoGen 文档（microsoft.github.io/autogen）与 CrewAI 文档（docs.crewai.com），2025 版；分级：P0
-> 对应卡片：[[01-五种模式-Supervisor-Hierarchical-Router-Debate-Pipeline]]、[[01-子Agent交互协议设计]]、[[02-为什么共享上下文会让多Agent退化成单Agent]]；分级：P0
+> 对应卡片：[[01-五种模式-Supervisor-Hierarchical-Router-Debate-Pipeline]]]]、[[01-子Agent交互协议设计]]]]、[[02-为什么共享上下文会让多Agent退化成单Agent]]]]；分级：P0
 > 精读日期：2026-12-19
 
 ## 一句话结论

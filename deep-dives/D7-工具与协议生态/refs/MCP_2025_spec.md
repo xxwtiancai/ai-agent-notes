@@ -2,7 +2,7 @@
 
 > 类型：协议规范（一手）
 > 一手出处：Model Context Protocol 官方规范（modelcontextprotocol.io/specification；仓库 README 按 2025-06-18 版本与 2026 新特性讨论）
-> 对应卡片：[[01-三种原语-tools-resources-prompts]]、[[02-传输方式-stdio-SSE-StreamableHTTP]]、[[03-写一个MCP-Server]]、[[08-2026规范新特性-无状态核心Tasks-MCPApps]]；分级：P0
+> 对应卡片：[[01-三种原语-tools-resources-prompts]]]]、[[02-传输方式-stdio-SSE-StreamableHTTP]]]]、[[03-写一个MCP-Server]]]]、[[08-2026规范新特性-无状态核心Tasks-MCPApps]]]]；分级：P0
 > 精读日期：2026-12-19
 
 ## 一句话结论

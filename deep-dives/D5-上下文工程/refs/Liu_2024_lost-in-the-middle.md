@@ -2,7 +2,7 @@
 
 > 类型：论文（arXiv:2307.03172，TACL 2024）
 > 一手出处：https://arxiv.org/abs/2307.03172 （Liu et al., "Lost in the Middle: How Language Models Use Long Contexts"）
-> 对应卡片：[[03-Lost-in-the-Middle与位置效应]]、[[03-Lost-in-the-Middle与位置效应]]、[[06-关键约束放哪里]]；分级：P0
+> 对应卡片：[[03-Lost-in-the-Middle与位置效应]]]]、[[03-Lost-in-the-Middle与位置效应]]]]、[[06-关键约束放哪里]]]]；分级：P0
 > 精读日期：2026-12-19
 
 ## 一句话结论

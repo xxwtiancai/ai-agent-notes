@@ -2,7 +2,7 @@
 
 > 类型：标准规范（语义约定）
 > 一手出处：OpenTelemetry Semantic Conventions for Generative AI（opentelemetry.io/docs/specs/semconv/gen-ai/，2025 版；该规范仍在演进）
-> 对应卡片：[[03-与OpenTelemetry语义约定的对齐]]、[[02-为什么三层都要有]]；分级：P0
+> 对应卡片：[[03-与OpenTelemetry语义约定的对齐]]]]、[[02-为什么三层都要有]]]]；分级：P0
 > 精读日期：2026-12-19
 
 ## 一句话结论

@@ -2,7 +2,7 @@
 
 > 类型：论文（arXiv:2508.03680，Microsoft Research，2025）
 > 一手出处：https://arxiv.org/abs/2508.03680 （Luo, Zhang, He 等，"Agent Lightning: Train ANY AI Agents with Reinforcement Learning"）
-> 对应卡片：[[01-Agent-Lightning的解耦设计]]、[[03-训练与Agent代码的解耦为什么重要]]、[[02-verl与TRL的定位]]；分级：P0
+> 对应卡片：[[01-Agent-Lightning的解耦设计]]]]、[[03-训练与Agent代码的解耦为什么重要]]]]、[[02-verl与TRL的定位]]]]；分级：P0
 > 精读日期：2026-12-19
 
 ## 一句话结论

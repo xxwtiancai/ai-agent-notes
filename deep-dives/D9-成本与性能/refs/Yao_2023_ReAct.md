@@ -2,7 +2,7 @@
 
 > 类型：论文（arXiv:2210.03629，ICLR 2023）
 > 一手出处：https://arxiv.org/abs/2210.03629 （Yao et al., "ReAct: Synergizing Reasoning and Acting in Language Models"）
-> 对应卡片：[[05-ReAct类循环的成本倍数]]、[[01-Agent成本结构与普通后端的差异]]、[[02-终止条件设计]]；分级：P0
+> 对应卡片：[[05-ReAct类循环的成本倍数]]]]、[[01-Agent成本结构与普通后端的差异]]]]、[[02-终止条件设计]]]]；分级：P0
 > 精读日期：2026-12-19
 
 ## 一句话结论
