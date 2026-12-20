@@ -30,3 +30,4 @@ site/
 dist/
 build/
 *.egg-info/
+traces.jsonl
