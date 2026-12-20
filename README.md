@@ -184,3 +184,10 @@ agent-notes/
 - **待补 TODO 盘点**：`python3 scripts/todo_audit.py` 重新生成 `plan/TODO-index.md`；优先级与迭代节奏见 [`plan/ROADMAP.md`](plan/ROADMAP.md)。
 - **行业层刷新**：`python3 scripts/industry_refresh.py` 生成 `industry/REFRESH-checklist.md`（价格/许可证/项目状态的季度复核清单；基线日期见各卡）。
 - 注意：`deep-dives/*/code/` 实验均为**纯标准库机制模拟**（其中 MCP Server/Client、编码 Agent 为真实子进程），不调用真实模型 API。
+
+
+## 9. 许可证
+
+- **代码**（`code/`、`deep-dives/*/code/`、`scripts/` 与卡片内的可运行代码块）：[MIT](LICENSE)
+- **文档内容**（`docs/`、`deep-dives/` 卡片与笔记、`industry/`、`notes/`、`projects/`、`plan/`、`templates/`）：[CC BY-NC-SA 4.0](LICENSE-DOCS)（署名—非商业性使用—相同方式共享 4.0）
+- 第三方论文、博客与规范仅作引用与链接，版权归原作者所有（出处以 `docs/98-资源清单.md` 与各 `refs/` 笔记为准）。
