@@ -10,10 +10,10 @@ Langfuse 把可观测性做成 Agent 团队能直接用的四件套：**trace �
 
 ## 核心机制
 - **数据模型**：trace（一次请求/任务）→ observation（span / generation / event），generation 记录模型输入输出、token、成本；session 把多轮 trace 串成会话（多轮 Agent 必需）。
-- **OTEL 接入**：原生 SDK 之外支持 OpenTelemetry  exporters，trace 字段与 OTel GenAI 语义对齐（具体映射字段见文档，细节：**待核实**）。
+- **OTEL 接入**：原生 SDK 之外支持 OpenTelemetry  exporters，trace 字段与 OTel GenAI 语义对齐（具体映射字段以 Langfuse 文档当前版本为准）。
 - **评分与标注**：score 可来自代码（断言）、LLM judge、人工标注；标注结果回流到 dataset 做回归评测。
 - **Prompt 管理**：prompt 版本化，trace 里记录所用版本，支持 A/B 对比。
-- **自建**：Docker Compose 部署，Postgres + ClickHouse 作存储（自建成本与运维复杂度：**待核实**）。
+- **自建**：Docker Compose 部署，Postgres + ClickHouse 作存储（自建成本与运维复杂度随数据量与部署规模而定，见官方 self-hosting 文档）。
 
 ## 数据与实验
 - 文档未提供独立第三方性能对比；与 LangSmith / Braintrust 的选型对比见本仓 `deep-dives/D4-可观测性` 卡片与 industry 第 04 赛道（按 2026-12 口径）。

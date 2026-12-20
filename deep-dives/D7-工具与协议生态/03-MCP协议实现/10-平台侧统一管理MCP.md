@@ -95,10 +95,8 @@ print(enabled_tools("orders-server", ALLOW))
 ## 6. 关联卡片
 
 - [[07-MCP安全性设计]]
-- [[10-平台侧统一管理MCP]]
 - [[03-工具分层与分组]]
 - 协作：D6 · 03 权限模型
-
 ## 待补 TODO
 
 - [ ] 补「MCP 网关」的架构图（请求经网关到 Server）

@@ -74,8 +74,6 @@ assert place("约束", noise, "head")[0] == "约束" and place("约束", noise, 
 
 - [[02-context-rot现象与机制]]
 - [[06-关键约束放哪里]]
-- 入门版：[[03-Lost-in-the-Middle与位置效应]]
-
 ## 待补 TODO
 
 - [ ] 核对论文数据与表格编号

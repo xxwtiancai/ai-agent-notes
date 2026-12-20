@@ -22,10 +22,12 @@ D4 / {子域编号} — 实验名
 
 ## 实验清单
 
-- [x] `01_tracing.py` —— event / span / trace 三层最小实现
-- [x] `02_schema.py` —— 轨迹 Schema + 全量留存 + 脱敏
-- [x] `03_cost_attribution.py` —— 按任务 / 用户 / 版本归因，输出最贵环节
-- [x] `04_failure_taxonomy.py` —— 五类失败分类器 + 定位手册速查表
-- [x] `05_replay.py` —— 轨迹回放与决策链重放
-- [x] `06_alert.py` —— 告警指标与噪声控制
-- [x] `07_badcase_to_dataset.py` —— 轨迹转评测用例
+**实验性质**：除标注「真实子进程」者外，其余实验均为**确定性机制模拟**（纯标准库、不调用真实模型 API；文中数字为示例/估算，不是线上实测基准）。
+
+- [x] `01_tracing.py` —— event / span / trace 三层最小实现〔机制模拟〕
+- [x] `02_schema.py` —— 轨迹 Schema + 全量留存 + 脱敏〔机制模拟〕
+- [x] `03_cost_attribution.py` —— 按任务 / 用户 / 版本归因，输出最贵环节〔机制模拟〕
+- [x] `04_failure_taxonomy.py` —— 五类失败分类器 + 定位手册速查表〔机制模拟〕
+- [x] `05_replay.py` —— 轨迹回放与决策链重放〔机制模拟〕
+- [x] `06_alert.py` —— 告警指标与噪声控制〔机制模拟〕
+- [x] `07_badcase_to_dataset.py` —— 轨迹转评测用例〔机制模拟〕

@@ -22,9 +22,11 @@ D3 / {子域编号} — 实验名
 
 ## 实验清单
 
-- [x] `01_dataset.py` —— 20 条评测集（正常 12 + 边界 4 + 已知失败 4）
-- [x] `02_metrics.py` —— 三层指标的采集与汇总
-- [x] `03_graders.py` —— 一个代码评分器 + 一个 LLM-judge（含 rubric）
-- [x] `04_judge_calibration.py` —— 人工标注 10 条，对比 LLM-judge，量化偏差
-- [x] `05_error_analysis.py` —— 读轨迹 → 归类 → 输出失败簇分布
-- [x] `06_regression_gate.py` —— 回归门禁：对比基线，掉了就退出非零
+**实验性质**：除标注「真实子进程」者外，其余实验均为**确定性机制模拟**（纯标准库、不调用真实模型 API；文中数字为示例/估算，不是线上实测基准）。
+
+- [x] `01_dataset.py` —— 20 条评测集（正常 12 + 边界 4 + 已知失败 4）〔机制模拟〕
+- [x] `02_metrics.py` —— 三层指标的采集与汇总〔机制模拟〕
+- [x] `03_graders.py` —— 一个代码评分器 + 一个 LLM-judge（含 rubric）〔机制模拟〕
+- [x] `04_judge_calibration.py` —— 人工标注 10 条，对比 LLM-judge，量化偏差〔机制模拟〕
+- [x] `05_error_analysis.py` —— 读轨迹 → 归类 → 输出失败簇分布〔机制模拟〕
+- [x] `06_regression_gate.py` —— 回归门禁：对比基线，掉了就退出非零〔机制模拟〕

@@ -19,7 +19,7 @@ OWASP LLM Top 10 是一套**风险分类清单**（不是防护方案）：它�
 - **向量与嵌入弱点**（LLM08）：向量库越权检索、跨租户串数据 → 作用域隔离、访问控制。
 - **错误信息/幻觉**（LLM09）：不实输出被信任 → 引用校验、可验证断言、人工复核。
 - **无界消耗**（LLM10）：token/工具调用被拖着无限消耗 → 预算护栏、步数上限、熔断。
-- 2025 版具体编号与命名可能调整（如是否保留"System Prompt Leakage"等）：**待核实**，引用时标版本。
+- 2025 版编号已核对：LLM01 Prompt Injection · LLM02 Sensitive Information Disclosure · LLM03 Supply Chain · LLM04 Data and Model Poisoning · LLM05 Improper Output Handling · LLM06 Excessive Agency · LLM07 System Prompt Leakage · LLM08 Vector and Embedding Weaknesses · LLM09 Misinformation · LLM10 Unbounded Consumption（来源：genai.owasp.org 2025）。
 
 ## 数据与实验
 - 分类框架文档，不含实验数据；条款解释与案例以官网为准。

@@ -15,7 +15,7 @@ ReAct 把推理（Thought）与行动（Action → Observation）交错在一个
 - **成本结构**：每步都把历史重新作为 prompt 发送，输入 token 随步数累积增长（平方级累计成本），且串行等待推高延迟。
 
 ## 数据与实验
-- 论文在 HotpotQA、Fever、ALFWorld、WebShop 等任务上报告了相对基线的提升（具体数字与消融表：**待核实**，未逐表转录）。
+- 论文在 HotpotQA、Fever、ALFWorld、WebShop 等任务上报告了相对基线的提升（具体数字与消融表见原文实验章节，本笔记不逐表转录）。
 - 论文未把 token 成本/延迟作为主指标报告——这正是工程侧要补的账（本仓 `D9/code/01_cost_model.py`）。
 
 ## 可迁移到工程的结论

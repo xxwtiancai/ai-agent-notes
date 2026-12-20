@@ -15,6 +15,8 @@
 
 ## 项目 A · mini-agent 框架
 
+> 📄 里程碑 / 验收清单 / 指标口径 / 简历话术：见 [A-mini-agent/README.md](A-mini-agent/README.md)
+
 **一句话**：不依赖任何 agent 框架，从零实现一个可 pip 安装的最小 Agent 框架。
 
 **必须有的能力**：
@@ -31,6 +33,8 @@
 ---
 
 ## 项目 B · MCP 工具中台 + 企业知识 Agent
+
+> 📄 里程碑 / 验收清单 / 指标口径 / 简历话术：见 [B-mcp-knowledge-agent/README.md](B-mcp-knowledge-agent/README.md)
 
 **一句话**：一个可运行的服务：用 MCP 统一接入多数据源，用 Agent 做带溯源的知识问答。
 
@@ -49,6 +53,8 @@
 ---
 
 ## 项目 C · 三大 Harness 架构对比与复现（推荐主打）
+
+> 📄 里程碑 / 验收清单 / 指标口径 / 简历话术：见 [C-harness-comparison/README.md](C-harness-comparison/README.md)
 
 **一句话**：精读三套真实 Agent Harness 的源码，横向对比六大子系统，提炼设计模式，并复现关键设计。
 

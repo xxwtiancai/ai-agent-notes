@@ -22,10 +22,12 @@ D5 / {子域编号} — 实验名
 
 ## 实验清单
 
-- [x] `01_context_budget.py` —— 六类内容的 token 分布统计 + 预算表生成
-- [x] `02_compression.py` —— 四手段实现 + 不可压缩清单 + 自测"关键约束不丢"
-- [x] `03_position_effect.py` —— 把同一约束放头/中/尾，量化效果差异
-- [x] `04_notes_externalize.py` —— 结构化笔记 + 上下文只留指针
-- [x] `05_subagent_isolation.py` —— 子 Agent 隔离 vs 共享的 token 与效果对比
-- [x] `06_jit_retrieval.py` —— JIT 检索 vs 前置注入的效果与成本对比
-- [x] `07_pollution_diag.py` —— 构造上下文污染与工具污染，输出可观测信号
+**实验性质**：除标注「真实子进程」者外，其余实验均为**确定性机制模拟**（纯标准库、不调用真实模型 API；文中数字为示例/估算，不是线上实测基准）。
+
+- [x] `01_context_budget.py` —— 六类内容的 token 分布统计 + 预算表生成〔机制模拟〕
+- [x] `02_compression.py` —— 四手段实现 + 不可压缩清单 + 自测"关键约束不丢"〔机制模拟〕
+- [x] `03_position_effect.py` —— 把同一约束放头/中/尾，量化效果差异〔机制模拟〕
+- [x] `04_notes_externalize.py` —— 结构化笔记 + 上下文只留指针〔机制模拟〕
+- [x] `05_subagent_isolation.py` —— 子 Agent 隔离 vs 共享的 token 与效果对比〔机制模拟〕
+- [x] `06_jit_retrieval.py` —— JIT 检索 vs 前置注入的效果与成本对比〔机制模拟〕
+- [x] `07_pollution_diag.py` —— 构造上下文污染与工具污染，输出可观测信号〔机制模拟〕

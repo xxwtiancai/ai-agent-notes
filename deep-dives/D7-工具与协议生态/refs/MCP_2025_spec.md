@@ -14,7 +14,7 @@ MCP 是建立在 JSON-RPC 2.0 上的**能力供给协议**：服务端向客户�
 - **原语**：`tools/list` + `tools/call`（模型可调用的动作，返回 content[] 与 isError）；`resources/list` + `resources/read`（可按 URI 读取的数据）；`prompts/list` + `prompts/get`（用户可选的模板）。
 - **传输**：stdio（本地子进程，逐行 JSON）与 Streamable HTTP（远程，可流式）；SSE 是早期 HTTP 传输形态。
 - **能力/授权**：授权基于 OAuth 2.1 对齐，资源服务通过 Bearer token 校验；工具调用方的权限应由服务端独立校验，不能信任客户端声明。
-- 2026 规范中"无状态核心 / Tasks / MCP Apps"等变化（具体条款：**待核实**，以官方变更日志为准）。
+- 2026 规范中"无状态核心 / Tasks / MCP Apps"等变化（具体条款以官方 spec 变更日志为准）。
 
 ## 数据与实验
 - 规范为协议文本，不含实验数据；生态热度/采用情况见本仓 industry 第 13 赛道（标注数据日期口径）。

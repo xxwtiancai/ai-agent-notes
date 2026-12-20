@@ -17,7 +17,7 @@
 - 与"coding agent 评测"的关系：长任务的可靠性指标是"多轮后仍满足全部验收"而非单轮看起来对。
 
 ## 数据与实验
-- 博客不含可引用统计（通过率等：**待核实**）。可运行对照：`deep-dives/D10-垂直Agent深潜/code/01_coding_agent.py`（两轮修复 + 失败如实报告）与 `D5/05_subagent_isolation.py`（隔离省 token）。
+- 博客为工程实践总结，不含可引用统计（无通过率数字）。可运行对照：`deep-dives/D10-垂直Agent深潜/code/01_coding_agent.py`（两轮修复 + 失败如实报告）与 `D5/05_subagent_isolation.py`（隔离省 token）。
 
 ## 可迁移到工程的结论
 - 进度文件字段：目标 / 已完成 / 下一步 / 已知失败与复现命令 / 硬约束（不可改的接口与测试）。

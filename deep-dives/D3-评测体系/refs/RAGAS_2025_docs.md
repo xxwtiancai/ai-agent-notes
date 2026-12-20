@@ -16,7 +16,7 @@ RAG 专项指标（faithfulness、context precision/recall、answer relevancy）
 - 文档说明指标依赖 LLM 作为评判者，建议给 judge 指定更强模型并做校准。
 
 ## 数据与实验
-- 各指标在公开数据集上的相关性报告：以文档/论文版本为准，具体数值：**待核实**。
+- 各指标在公开数据集上的相关性报告：以文档/论文版本为准（本笔记不引用具体相关系数）。
 - 局限：LLM judge 的长度偏差、位置偏差会传导到指标；需像本仓 `deep-dives/D9-成本与性能/code/04_semantic_cache.py` 一样做反例校验（换一个数字是否仍判对）。
 
 ## 可迁移到工程的结论

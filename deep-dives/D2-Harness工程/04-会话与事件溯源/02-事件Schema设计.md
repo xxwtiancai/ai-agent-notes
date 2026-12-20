@@ -83,8 +83,6 @@ assert state["final"] == "北京晴" and state["calls"] == ["weather"]
 - [[01-状态定义与状态机]]
 - [[03-事件溯源与replay]]
 - 深潜：[[D4-可观测性]]（轨迹 Schema）
-- 入门版：[[02-事件Schema设计]]
-
 ## 待补 TODO
 
 - [ ] 补完整事件类型表

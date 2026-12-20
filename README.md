@@ -140,12 +140,13 @@ agent-notes/
 │   ├── 01-沙箱与代码执行/ … 15-Agent身份授权与连接器/
 │   ├── README.md             # 赛道总表 + 五步选型漏斗 + 许可证速查
 │   └── AGENTS.md             # 项目元数据/许可证/状态的真实性规范
-├── plan/                     # 施工图：逐子域逐卡写作要求与调度提示词
+├── plan/                     # 施工图 + ROADMAP.md（剩余待补路线）+ TODO-index.md（全部 TODO 索引）
 ├── templates/
 │   ├── 框架卡模板.md
 │   ├── 面试题模板.md
 │   └── 每日日志模板.md
 ├── code/                     # 最小可运行模板代码（每张卡配套）
+├── scripts/                  # 自检与盘点：check.py / todo_audit.py / industry_refresh.py
 ├── projects/                 # 简历项目：三个可展示的工程
 ├── notes/daily/              # 七天学习日志
 └── assets/                   # 图片、导图、架构图
@@ -175,3 +176,11 @@ agent-notes/
 ## 7. 参考与致谢
 
 本仓库的方法论借鉴了 labuladong 的算法笔记；知识结构参考了 Anthropic《Building effective agents》、Datawhale《Hello-Agents》、Microsoft《AI Agents for Beginners》与 Hugging Face AI Agents Course。详见 `docs/98-资源清单.md`。
+
+
+## 8. 维护与自检
+
+- **一键内容门禁**：`python3 scripts/check.py`（约 25 秒）——卡片六段骨架、wiki 链接（含自链接）、全部 615 个卡片代码块实跑、70 个深潜实验、33 篇 refs 结构、违禁字面量；`--static` 可只跑静态检查。GitHub Actions（`.github/workflows/check.yml`）每次推送自动执行。
+- **待补 TODO 盘点**：`python3 scripts/todo_audit.py` 重新生成 `plan/TODO-index.md`；优先级与迭代节奏见 [`plan/ROADMAP.md`](plan/ROADMAP.md)。
+- **行业层刷新**：`python3 scripts/industry_refresh.py` 生成 `industry/REFRESH-checklist.md`（价格/许可证/项目状态的季度复核清单；基线日期见各卡）。
+- 注意：`deep-dives/*/code/` 实验均为**纯标准库机制模拟**（其中 MCP Server/Client、编码 Agent 为真实子进程），不调用真实模型 API。

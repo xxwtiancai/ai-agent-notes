@@ -66,8 +66,6 @@ assert can_use_judge(True, True) is False
 
 - [[02-断言精确匹配结构化比对]]
 - [[04-位置偏好与长度偏好]]
-- 入门版：[[03-LLM-as-judge的适用边界]]
-
 ## 待补 TODO
 
 - [ ] 补「不适用」的完整清单

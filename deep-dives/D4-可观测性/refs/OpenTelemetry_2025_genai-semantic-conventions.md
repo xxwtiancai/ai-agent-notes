@@ -13,10 +13,10 @@ OTel 的 GenAI 语义约定给 Agent 可观测性提供了一套**通用字段�
 - **模型属性**：provider/模型名、请求参数（temperature 等）、用量（输入/输出 token）、finish reason；工具属性：工具名、调用参数（需脱敏）。
 - **事件**：提示词与补全内容以 event 形式挂在 span 上，并受"内容采集开关"控制（默认应避免记录敏感原文）。
 - **指标**：token 用量、操作时长等可映射为 metric。
-- 名字与字段在 2025 年内多次调整（如属性前缀/结构变化）——具体字段以你对齐时的规范版本为准，**待核实**。
+- 名字与字段在 2025 年内多次调整（如属性前缀/结构变化）——具体字段以你对齐时的规范版本为准（见 opentelemetry.io/docs/specs/semconv/gen-ai/）。
 
 ## 数据与实验
-- 规范文档不含实验数据；落地兼容性依赖各 SDK 实现（Langfuse/LangSmith 等对 OTel 的支持程度：**待核实**，见 industry/04 赛道）。
+- 规范文档不含实验数据；落地兼容性依赖各 SDK 实现（Langfuse/LangSmith 等对 OTel 的支持程度见 industry/04 赛道，按标注日期）。
 
 ## 可迁移到工程的结论
 - 自己定轨迹 schema 时，**概念对齐 OTel**（trace/span/event + gen_ai 命名），字段可以另外加，别自创一套平行宇宙。

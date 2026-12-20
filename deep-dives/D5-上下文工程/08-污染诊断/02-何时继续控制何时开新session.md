@@ -70,8 +70,6 @@ assert decide("context", "severe").startswith("开新")
 
 - [[01-上下文污染vs工具污染]]
 - [[03-污染的传播与隔离]]
-- 入门版：[[02-何时继续控制何时开新session]]
-
 ## 待补 TODO
 
 - [ ] 补「彻底跑偏」的判据
